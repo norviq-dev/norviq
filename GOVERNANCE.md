@@ -55,7 +55,8 @@ discussed there before code is written. There is no separate proposal document o
 ## How code lands
 
 A pull request is merged by the maintainer once CI passes and the maintainer has reviewed it.
-**There is currently no required-review gate on `main`**: branch protection is not enabled, and
+**There is currently no required-review gate on `main`**: branch protection requires a pull request
+and blocks force pushes and deletion, but requires no approving review and does not bind the admin, and
 across the project's first hundred pull requests no review has been formally submitted, including on
 the maintainer's own. That is an accurate description, not an aspiration. For changes to enforcement,
 authentication or policy semantics a second pair of eyes is *asked for*; it cannot yet be guaranteed,

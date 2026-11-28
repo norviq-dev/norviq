@@ -442,8 +442,9 @@ were missed:
   bidi-characters, …) on top of semgrep's `ui/src` pass (see
   [`security-baseline.md`](engineering/security-baseline.md) for the full triage rule and the
   whole-repo-scan ratchet plan).
-- **No check is required to merge.** `main` has no branch protection or ruleset today, so a failing
-  check reports on the PR or commit and stops nothing by itself. Making the fail-closed checks required
+- **No check is required to merge.** Branch protection on `main` requires a pull request but no
+  status check and no approving review, so a failing check reports on the PR or commit and stops
+  nothing by itself. Making the fail-closed checks required
   is pending, not applied.
 - **FOSSA** dependency scanning covers open-source license/security posture (badge on the repo
   README).
