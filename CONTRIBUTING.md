@@ -81,7 +81,7 @@ cd ui && npm run dev -- --port 5173 --strictPort                       # console
 ### What actually runs
 
 ```bash
-# Python — 1400+ tests. `make test` and `make lint` are thin aliases for the first two.
+# Python — 5,000+ tests. `make test` and `make lint` are thin aliases for the first two.
 pytest tests/ -v --tb=short
 ruff check norviq/ tests/
 
@@ -138,7 +138,7 @@ Two things that catch contributors out:
 
 - **`fossa.yml` is skipped on fork PRs** — it needs a repo secret. A maintainer runs it after merge
   to `main`, so a dependency bump can still be rejected post-review.
-- **Image scanning is not a PR gate.** Trivy scans the four built images in `build.yml`, which only
+- **Image scanning is not a PR gate.** Trivy scans the five built images in `build.yml`, which only
   runs on push to `main` (the images don't exist at PR time). The `iac` job's Trivy pass is
   *config/filesystem* only, and report-only.
 
